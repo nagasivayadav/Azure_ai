@@ -1,6 +1,4 @@
 streamlit
-scikit-learn
 pandas
 joblib
-matplotlib
-nltk
+scikit-learn
